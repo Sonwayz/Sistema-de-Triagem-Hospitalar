@@ -29,5 +29,3 @@ def delete_user_endpoint(user_id: int, db: Session = Depends(get_db)):
     if not deleted:
         raise HTTPException(status_code=404, detail="Usuário não encontrado")
     return {"message": "Usuário deletado com sucesso!"}
-
-
